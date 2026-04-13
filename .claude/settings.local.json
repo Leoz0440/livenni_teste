@@ -8,7 +8,8 @@
       "Bash(npm cache:*)",
       "Bash(npm create:*)",
       "Bash(vercel --prod)",
-      "Bash(vercel login:*)"
+      "Bash(vercel login:*)",
+      "Bash(gh:*)"
     ]
   }
 }
